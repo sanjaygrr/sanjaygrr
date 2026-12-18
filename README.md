@@ -32,4 +32,4 @@ I build full-stack products: booking engines, dashboards and mobile apps. Before
 
 **Stack:** Python · PyTorch · Norse · MNE · scikit-learn · TypeScript · React · Railway
 
-<sub>Open to research collaborations in neuromorphic computing and BCI. Reach me on X: <a href="https://x.com/sanjaygrr">@sanjaygrr</a></sub>
+<sub><i>Still doing my best.</i><br>Open to research collaborations in neuromorphic computing and BCI. Reach me on X: <a href="https://x.com/sanjaygrr">@sanjaygrr</a></sub>
