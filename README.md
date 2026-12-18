@@ -2,34 +2,36 @@
   <img src="assets/banner.svg" alt="Sanjay Ramchandani — spiking neural networks, brain-computer interfaces, open science" width="100%">
 </p>
 
-I'm a software engineer from Chile moving into **neuromorphic computing and neurotechnology**, the place where brain-inspired hardware meets decoding the brain itself. During the day I run operations and build the software for a boutique hotel. The rest of my time goes into open science code.
+Hi, I'm Sanjay. I'm a software engineer from Chile who got bored of computers that are always on and decided to teach them to **think in spikes, like a brain**. My day job is running a boutique hotel and writing its software, so yes, I can fix both your booking engine and your neural network. Just not at the same time.
 
-### Now
+I studied physics for a while, dropped out, and became an engineer. Now I'm crawling back to science one pull request at a time.
 
-- **[spikemoabb](https://github.com/sanjaygrr/spikemoabb):** spiking neural network pipelines for [MOABB](https://github.com/NeuroTechX/moabb), the standard EEG/BCI benchmark. In my first result, a CSP + LIF spiking encoder matches the classic CSP + LDA on 9 subjects (AUC 0.836 vs 0.837), and only ~230 spikes per trial reach the classifier.
-- Contributing to the open neuromorphic ecosystem: [Norse](https://github.com/norse/norse) and [Brian2](https://github.com/brian-team/brian2).
-- Getting ready for a master's in AI and neurotechnology.
+### What I'm up to
 
-### Science projects
+- **[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** puts spiking neural networks into [MOABB](https://github.com/NeuroTechX/moabb), the standard EEG/BCI benchmark, where nobody had put them before. The first result is a tie with the classic CSP + LDA on 9 subjects (AUC 0.836 vs 0.837), using only ~230 spikes per trial. The neurons barely broke a sweat.
+- Pestering the neuromorphic crowd at [Norse](https://github.com/norse/norse) and [Brian2](https://github.com/brian-team/brian2) with PRs.
+- Plotting my way into a master's in AI and neurotechnology. Professors: I come with benchmarks.
 
-| Project | What it does |
+### Science things I made
+
+| Project | In one line |
 |---|---|
-| [spikemoabb](https://github.com/sanjaygrr/spikemoabb) | Reproducible SNN baselines for brain-computer interfaces (Norse + MOABB) |
-| [pypsa-chile](https://github.com/sanjaygrr/pypsa-chile) | Open dispatch model of the Chilean power system with PyPSA and public data |
-| [flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark) | Leakage-aware benchmark for soft sensors on the public iron-ore flotation dataset |
-| [qe-inspect](https://github.com/sanjaygrr/qe-inspect) | Diagnostic reports for Quantum ESPRESSO output files |
+| [spikemoabb](https://github.com/sanjaygrr/spikemoabb) | Spiking nets reading brainwaves, benchmarked properly |
+| [pypsa-chile](https://github.com/sanjaygrr/pypsa-chile) | The whole Chilean power grid in Python, with public data only |
+| [flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark) | Soft sensors for mining that don't cheat by peeking at the future |
+| [qe-inspect](https://github.com/sanjaygrr/qe-inspect) | Tells you why your Quantum ESPRESSO run went wrong, politely |
 
-### Open source contributions
+### Stuff other people accepted (they actually merged it)
 
-- **TEOS-10 / GSW-Python** (oceanography): packaging fix merged ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)); masked-array fix under review ([#305](https://github.com/TEOS-10/GSW-Python/pull/305))
-- **PyPSA-Earth** (energy systems): Chilean reference datasets ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81)) and a CI fix ([#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)), both merged
-- **Norse** (spiking networks): Izhikevich + STDP example notebook ([#470](https://github.com/norse/norse/pull/470))
-- **Imageomics / pybioclip** (biodiversity AI): vectorized taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206))
+- **TEOS-10 / GSW-Python** (the seawater equations oceanographers use): packaging fix merged ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)); masked-array fix under review ([#305](https://github.com/TEOS-10/GSW-Python/pull/305))
+- **PyPSA-Earth** (energy models for the whole planet): Chilean datasets ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81)) and a CI fix ([#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)), both merged
+- **Norse**: Izhikevich neuron + STDP learning notebook ([#470](https://github.com/norse/norse/pull/470)), waiting on review
+- **pybioclip** (AI that names species from photos): faster taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206))
 
-### Also
+### Side quests
 
-I build full-stack products: booking engines, dashboards and mobile apps. Before all this I studied physics at Universidad de Concepción, and I like making browser experiments with canvas and SVG.
+Booking engines, dashboards, mobile apps, and a lot of pointless-but-beautiful browser experiments: a 3D cat, a scorpion that follows your cursor, a lamp you can pull. Scroll my repos at your own risk.
 
 **Stack:** Python · PyTorch · Norse · MNE · scikit-learn · TypeScript · React · Railway
 
-<sub><i>Still doing my best.</i><br>Open to research collaborations in neuromorphic computing and BCI. Reach me on X: <a href="https://x.com/sanjaygrr">@sanjaygrr</a></sub>
+<sub><i>Still doing my best.</i><br>Want to collaborate on neuromorphic computing or BCI, or just argue about spikes? Find me on X: <a href="https://x.com/sanjaygrr">@sanjaygrr</a></sub>
