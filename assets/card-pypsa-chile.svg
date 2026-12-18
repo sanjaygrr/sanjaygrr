@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-label="pypsa-chile: The Chilean power grid in Python">
+<rect x="4" y="8" width="410" height="168" rx="20" fill="#14121F"/><rect x="0" y="2" width="410" height="168" rx="20" fill="#FFD23F"/>
+<text x="26" y="52" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" font-weight="900" fill="#14121F">pypsa-chile</text>
+<text x="26" y="88" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#14121F">The Chilean power grid in Python</text>
+<text x="26" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#14121F" opacity=".75">public data only, no excuses</text>
+<text x="26" y="150" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#14121F">open repo →</text>
+<g stroke="#14121F" fill="none" stroke-width="3" stroke-linecap="round" opacity=".85"><path d="M335 150 L355 120 L375 150 M345 135 H365 M355 120 V105"/><circle cx="385" cy="128" r="6"/></g></svg>

@@ -14,12 +14,12 @@ I studied physics for a while, dropped out, and became an engineer. Now I'm craw
 
 ### Science things I made
 
-| Project | In one line |
-|---|---|
-| [spikemoabb](https://github.com/sanjaygrr/spikemoabb) | Spiking nets reading brainwaves, benchmarked properly |
-| [pypsa-chile](https://github.com/sanjaygrr/pypsa-chile) | The whole Chilean power grid in Python, with public data only |
-| [flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark) | Soft sensors for mining that don't cheat by peeking at the future |
-| [qe-inspect](https://github.com/sanjaygrr/qe-inspect) | Tells you why your Quantum ESPRESSO run went wrong, politely |
+<p align="center">
+  <a href="https://github.com/sanjaygrr/spikemoabb"><img src="assets/card-spikemoabb.svg" width="48%" alt="spikemoabb"></a>
+  <a href="https://github.com/sanjaygrr/pypsa-chile"><img src="assets/card-pypsa-chile.svg" width="48%" alt="pypsa-chile"></a>
+  <a href="https://github.com/sanjaygrr/flotation-benchmark"><img src="assets/card-flotation-benchmark.svg" width="48%" alt="flotation-benchmark"></a>
+  <a href="https://github.com/sanjaygrr/qe-inspect"><img src="assets/card-qe-inspect.svg" width="48%" alt="qe-inspect"></a>
+</p>
 
 ### Stuff other people accepted (they actually merged it)
 
