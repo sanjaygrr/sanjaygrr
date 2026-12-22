@@ -15,6 +15,7 @@ The figure above is real data: 40 of the 12,500 neurons in [my Brunel (2000) net
 
 - **[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** puts spiking neural networks inside [MOABB](https://github.com/NeuroTechX/moabb), the standard benchmark for brain-computer interfaces. On 9 people it tied with the classic method (AUC 0.836 vs 0.837). Then I ran it on 109 and it lost, 0.620 to 0.647. That's in the README too. Best lead so far: it struggles when each person has few trials.
 - **[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** rebuilds a classic network paper in Brian2, then again from scratch in NumPy, because I didn't trust myself the first time. The firing rates match the paper. One number depended on how I had wired the network, and the README says so.
+- **[abejas-spikes](https://github.com/sanjaygrr/abejas-spikes)** listens to 53 beehives to guess how strong each colony is. The microphone works. Counting the boxes works better. The bees were not consulted.
 
 ### Before the neurons
 
