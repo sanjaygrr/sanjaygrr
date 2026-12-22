@@ -1,39 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Figure 1 — Sanjay Ramchandani: Chilean software engineer, former physics student, moving into neuromorphic computing and brain-computer interfaces" width="100%">
+  <img src="assets/banner.svg" alt="Figure 1. Sanjay Ramchandani, one subject on two shifts. Real spikes from a simulated network: by day the neurons fire all at once, after hours each one fires on its own time. Self-report: I'm doing my best xd." width="100%">
 </p>
 
-**Software engineer from Chile; former physics student; currently making the very reasonable career move toward neuromorphic computing, spiking neural networks, and brain–computer interfaces.** By daylight I run a boutique hotel and write its software. After hours I try to make computers stop being on all the time.
+I left physics before it could leave me, became a software engineer, and now I'm sneaking back into science through the neuromorphic door. By day I run a boutique hotel and write its software. At night I simulate neurons, which complain less than guests.
 
-**Fig. 1. Subject of a double shift.** Self-report: *I'm doing my best xd.* `n = 1`.
+The figure above is real data: 40 of the 12,500 neurons in [my Brunel (2000) network](https://github.com/sanjaygrr/brunel-2000), with the population rate underneath. Same neurons, different inhibition and input. Left is the hotel at check-in.
 
-### Current experiment
+### Neurons
 
-- **[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** puts spiking neural networks into [MOABB](https://github.com/NeuroTechX/moabb), the standard EEG/BCI benchmark, where nobody had put them before. First pass: CSP + LDA still wins by a hair on 9 subjects (**AUC 0.836 vs 0.837**), while the SNN uses only **~230 spikes/trial**. The neurons have excellent work-life balance.
-- I left physics before it could leave me, became an engineer, and am now plotting my way back into science—one reproducible benchmark and polite PR at a time. I occasionally pester the neuromorphic crowd at [Norse](https://github.com/norse/norse) and [Brian2](https://github.com/brian-team/brian2).
-- I’m aiming for a master’s in AI and neurotechnology. Future professors: the graphs are in the repo.
+<p>
+  <a href="https://github.com/sanjaygrr/spikemoabb"><img src="assets/card-spikemoabb.svg" width="49%" alt="spikemoabb: EEG events turned into spikes for a small network"></a>
+  <a href="https://github.com/sanjaygrr/brunel-2000"><img src="assets/card-brunel-2000.svg" width="49%" alt="brunel-2000: spikes of 24 simulated neurons firing in fast waves"></a>
+</p>
 
-### Figure panels
+- **[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** puts spiking neural networks inside [MOABB](https://github.com/NeuroTechX/moabb), the standard benchmark for brain-computer interfaces. On 9 people it ties with the classic method (AUC 0.836 vs 0.837) using about 230 spikes per trial. A tie on 9 people is not a victory, so more people are on the way.
+- **[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** rebuilds a classic network paper in Brian2, then again from scratch in NumPy, because I didn't trust myself the first time. The firing rates match the paper. One number depended on how I had wired the network, and the README says so.
 
-| Panel | Repository | Readout |
+### Before the neurons
+
+<p>
+  <a href="https://github.com/sanjaygrr/pypsa-chile"><img src="assets/card-pypsa-chile.svg" width="32.5%" alt="pypsa-chile: a power line running down Chile"></a>
+  <a href="https://github.com/sanjaygrr/flotation-benchmark"><img src="assets/card-flotation-benchmark.svg" width="32.5%" alt="flotation-benchmark: an inflated score next to an honest one"></a>
+  <a href="https://github.com/sanjaygrr/qe-inspect"><img src="assets/card-qe-inspect.svg" width="32.5%" alt="qe-inspect: a simulation output under inspection"></a>
+</p>
+
+- **[pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** models Chile's power grid with public data and compares it with what really happened that week.
+- **[flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** takes a popular mining dataset where a model scores R² 0.98, and shows it was peeking at the answers. Without the peeking and with shuffled hours, the same model gets 0.34.
+- **[qe-inspect](https://github.com/sanjaygrr/qe-inspect)** reads the output of a failed Quantum ESPRESSO run and tells you what broke, so you don't have to scroll through thousands of lines at 2 am.
+
+### Strangers who let me touch their code
+
+| Project | What I did | Status |
 | :-- | :-- | :-- |
-| <img src="assets/card-spikemoabb.svg" width="220" alt="Raster events becoming a spiking neural network"> | **[(a) spikemoabb](https://github.com/sanjaygrr/spikemoabb)** | EEG events, turned into spikes, then given to an SNN inside MOABB. |
-| <img src="assets/card-pypsa-chile.svg" width="220" alt="A north to south power-system bus across Chile"> | **[(b) pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** | A north–south Chilean power-system sketch: one long bus, several places to put load. |
-| <img src="assets/card-flotation-benchmark.svg" width="220" alt="A striped inflated benchmark bar compared with a lower solid bar"> | **[(c) flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** | Benchmark splits under inspection. The suspiciously tall striped bar is not invited to inflate the result. |
-| <img src="assets/card-qe-inspect.svg" width="220" alt="A measured output plot with an inspection mark"> | **[(d) qe-inspect](https://github.com/sanjaygrr/qe-inspect)** | Quantum ESPRESSO outputs, inspected before they become a very confident-looking plot. |
+| [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth-status), energy models of the planet | Chilean reference data ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81)) and a CI fix ([#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)) | Merged |
+| [GSW-Python](https://github.com/TEOS-10/GSW-Python), the seawater equations | Packaging fix ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)) | Merged |
+| | Masked arrays without the warning ([#305](https://github.com/TEOS-10/GSW-Python/pull/305)) | In review |
+| [Norse](https://github.com/norse/norse), spiking networks in PyTorch | Izhikevich neurons and STDP notebook ([#470](https://github.com/norse/norse/pull/470)) | In review |
+| [pybioclip](https://github.com/Imageomics/pybioclip), names species from photos | Faster taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206)) | In review |
 
-### Stuff other people accepted (they actually merged it)
+### Also in the drawer
 
-- **TEOS-10 / GSW-Python** — the seawater equations oceanographers use: packaging fix merged ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)); masked-array fix under review ([#305](https://github.com/TEOS-10/GSW-Python/pull/305)).
-- **PyPSA-Earth** — energy models for the whole planet: Chilean datasets ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81)) and a CI fix ([#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)), both merged.
-- **Norse** — Izhikevich neuron + STDP learning notebook ([#470](https://github.com/norse/norse/pull/470)), waiting on review.
-- **pybioclip** — AI that names species from photos: faster taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206)).
+A [scorpion that chases your cursor](https://github.com/sanjaygrr/Scorpion_Interactive_Cursor), a [street lamp in 3D](https://github.com/sanjaygrr/street_lamp3d) and a [tic-tac-toe in 3D](https://github.com/sanjaygrr/Gato3D). No scientific value. No regrets.
 
-### Side quests
-
-Booking engines, dashboards, mobile apps, and a questionable amount of browser nonsense: a 3D cat, a scorpion that follows your cursor, a lamp you can pull. Browse the repos at your own risk.
-
-**Stack:** Python · PyTorch · Norse · MNE · scikit-learn · TypeScript · React · Railway
-
-*Still doing my best.*
-
-Want to collaborate on neuromorphic computing or BCI, or just argue about spikes? Find me on X: [@sanjaygrr](https://x.com/sanjaygrr)
+I'm looking for a master's where I can do this during daylight. If you work on spikes, brains or hardware that sleeps when nothing happens, I'm [@sanjaygrr on X](https://x.com/sanjaygrr).
