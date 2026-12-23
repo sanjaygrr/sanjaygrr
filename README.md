@@ -39,10 +39,13 @@ The figure is data. I simulated the network from [Brunel (2000)](https://github.
 ### Play
 
 <p>
-  <a href="https://perfil-3d-production-bde6.up.railway.app"><img src="assets/island.jpg" width="32%" alt="A low-poly island seen from the air, with an explorer in a green hat"></a>
-  <a href="https://sanjaygrr.github.io/Gato3D/"><img src="assets/tictactoe.jpg" width="32%" alt="A 3 by 3 by 3 wireframe tic-tac-toe with one X placed"></a>
-  <a href="https://sanjaygrr.github.io/the-cube-tcw/"><img src="assets/cube.jpg" width="32%" alt="A Rubik's cube halfway through a turn"></a>
+  <a href="https://sanjaygrr.github.io/Guante/"><img src="assets/guante.jpg" width="49%" alt="Four lanes of glowing notes running between two ridges drawn from sound"></a>
+  <a href="https://perfil-3d-production-bde6.up.railway.app"><img src="assets/island.jpg" width="49%" alt="A low-poly island seen from the air, with an explorer in a green hat"></a>
+  <a href="https://sanjaygrr.github.io/Gato3D/"><img src="assets/tictactoe.jpg" width="49%" alt="A 3 by 3 by 3 wireframe tic-tac-toe with one X placed"></a>
+  <a href="https://sanjaygrr.github.io/the-cube-tcw/"><img src="assets/cube.jpg" width="49%" alt="A Rubik's cube halfway through a turn"></a>
 </p>
+
+**[Guante](https://sanjaygrr.github.io/Guante/)** &nbsp; A rhythm game you play with your bare hand. Point a webcam at it, paste a YouTube song, and each finger is a note. Keyboard works too.
 
 **[The island](https://perfil-3d-production-bde6.up.railway.app)** &nbsp; My CV as a place. Six stations, day and night, and you can fly.
 
