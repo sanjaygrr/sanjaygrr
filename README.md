@@ -1,52 +1,55 @@
-<p align="center">
-  <img src="assets/night.svg" alt="Night in the mountains: a lit tent, a guitar and an open laptop. Every star is a neuron firing. The mountains are all of them at once." width="100%">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/attractor.jpg">
+  <img src="assets/attractor.webp" width="100%" alt="What 12,500 neurons do when they agree. A slowly turning tangle of light: 500 ms of a simulated network drawn from its firing rate, its recent past and its mean voltage.">
+</picture>
 
-I studied physics, left before finishing and became a software engineer. Programming stuck. I still get a small kick when something I wrote runs on the first try, partly because it's rare.
+I started in physics, became a software engineer, and now spend my free hours on spiking neural networks and brain-computer interfaces. I like questions that end in a number, including when the number says I was wrong.
 
-These days I simulate neurons, teach small networks to read brain signals, and fix things in scientific software I like. Away from the keyboard there's a guitar, a piano, and any place dark enough to see the stars.
+The figure is data. I simulated the network from [Brunel (2000)](https://github.com/sanjaygrr/brunel-2000), all 12,500 neurons, and drew the path its activity follows. Every loop is one wave of firing through the network, about 180 per second. Orange is where it fires hardest. The code is in [figure](figure).
 
-That sky is real data, by the way: 327 spikes from 40 of the 12,500 neurons in [my Brunel (2000) network](https://github.com/sanjaygrr/brunel-2000). The mountains are the firing rate of the whole network. The tent is artistic license.
-
-### Neurons
-
-<p>
-  <a href="https://github.com/sanjaygrr/spikemoabb"><img src="assets/card-spikemoabb.svg" width="49%" alt="spikemoabb: EEG events turned into spikes for a small network"></a>
-  <a href="https://github.com/sanjaygrr/brunel-2000"><img src="assets/card-brunel-2000.svg" width="49%" alt="brunel-2000: spikes of 24 simulated neurons firing in fast waves"></a>
-</p>
-
-- **[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** puts spiking neural networks inside [MOABB](https://github.com/NeuroTechX/moabb), the standard benchmark for brain-computer interfaces. On 9 people it tied with the classic method (AUC 0.836 vs 0.837). Then I ran it on 109 and it lost, 0.620 to 0.647. That's in the README too. Best lead so far: it struggles when each person has few trials.
-- **[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** rebuilds a classic network paper in Brian2, then again from scratch in NumPy, because I didn't trust myself the first time. The firing rates match the paper. One number depended on how I had wired the network, and the README says so.
-- **[abejas-spikes](https://github.com/sanjaygrr/abejas-spikes)** listens to 53 beehives to guess how strong each colony is. The microphone works. Counting the boxes works better. The bees were not consulted.
-
-### Before the neurons
+### Research
 
 <p>
-  <a href="https://github.com/sanjaygrr/pypsa-chile"><img src="assets/card-pypsa-chile.svg" width="32.5%" alt="pypsa-chile: a power line running down Chile"></a>
-  <a href="https://github.com/sanjaygrr/flotation-benchmark"><img src="assets/card-flotation-benchmark.svg" width="32.5%" alt="flotation-benchmark: an inflated score next to an honest one"></a>
-  <a href="https://github.com/sanjaygrr/qe-inspect"><img src="assets/card-qe-inspect.svg" width="32.5%" alt="qe-inspect: a simulation output under inspection"></a>
+  <a href="https://github.com/sanjaygrr/spikemoabb"><img src="assets/spikemoabb.png" width="32%" alt="109 brains, two decoders: one line per person, orange for the 42 where the spiking network won"></a>
+  <a href="https://github.com/sanjaygrr/brunel-2000"><img src="assets/brunel.png" width="32%" alt="12,500 neurons, one rhythm: spikes of 700 neurons over 36 ms, firing in vertical bands"></a>
+  <a href="https://github.com/sanjaygrr/abejas-spikes"><img src="assets/abejas.png" width="32%" alt="53 hives, one microphone: the microphone lowers the error, counting boxes lowers it more"></a>
 </p>
 
-- **[pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** models Chile's power grid with public data and compares it with what really happened that week.
-- **[flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** takes a popular mining dataset where a model scores R² 0.98, and shows it was peeking at the answers. Without the peeking and with shuffled hours, the same model gets 0.34.
-- **[qe-inspect](https://github.com/sanjaygrr/qe-inspect)** reads the output of a failed Quantum ESPRESSO run and tells you what broke, so you don't have to scroll through thousands of lines at 2 am.
+**[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** &nbsp; Can a spiking network read intentions from EEG as well as the classic method? On 9 people it tied. On 109 it lost, 0.620 to 0.647. The best lead so far: it struggles when each person has few trials.
 
-### Strangers who let me touch their code
+**[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** &nbsp; A classic of theoretical neuroscience, rebuilt in Brian2 and again from scratch in NumPy, to check that the result belongs to the physics and not to the simulator.
 
-| Project | What I did | Status |
+**[abejas-spikes](https://github.com/sanjaygrr/abejas-spikes)** &nbsp; Can a microphone tell how strong a beehive is? Yes. Can it beat counting the boxes? No.
+
+**[flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** &nbsp; A popular mining dataset where models score R² 0.98 by seeing the answers. Without the leak, the same model gets 0.34.
+
+**[pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** &nbsp; Chile's power grid from public data, compared with what the grid really did that week.
+
+**[qe-inspect](https://github.com/sanjaygrr/qe-inspect)** &nbsp; Reads a failed Quantum ESPRESSO run and says what broke.
+
+### Open source
+
+| Project | Contribution | |
 | :-- | :-- | :-- |
-| [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth-status), energy models of the planet | Chilean reference data ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81)) and a CI fix ([#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)) | Merged |
-| [GSW-Python](https://github.com/TEOS-10/GSW-Python), the seawater equations | Packaging fix ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)) | Merged |
-| | Masked arrays without the warning ([#305](https://github.com/TEOS-10/GSW-Python/pull/305)) | In review |
-| [Norse](https://github.com/norse/norse), spiking networks in PyTorch | Izhikevich neurons and STDP notebook ([#470](https://github.com/norse/norse/pull/470)) | In review |
-| | Neurons that were quietly sharing one reset value ([#482](https://github.com/norse/norse/pull/482)) | In review |
-| [pybioclip](https://github.com/Imageomics/pybioclip), names species from photos | Faster taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206)) | In review |
+| [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth-status) | Chilean reference data, CI fix | merged [#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81) [#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82) |
+| [GSW-Python](https://github.com/TEOS-10/GSW-Python) | Packaging fix, masked arrays | merged [#303](https://github.com/TEOS-10/GSW-Python/pull/303), open [#305](https://github.com/TEOS-10/GSW-Python/pull/305) |
+| [Norse](https://github.com/norse/norse) | Neurons that shared one reset value, STDP notebook | open [#482](https://github.com/norse/norse/pull/482) [#470](https://github.com/norse/norse/pull/470) |
+| [pybioclip](https://github.com/Imageomics/pybioclip) | Faster taxonomic aggregation | open [#206](https://github.com/Imageomics/pybioclip/pull/206) |
 
-### Also in the drawer
+### Play
 
-- **[A Guitar Hero for a glove](https://github.com/sanjaygrr/Guante)** (2024). Rhythm games to practice hand coordination, made for a special glove. It finds the beat of any song you give it. The menu has one game and eight slots called "Empty". I had plans.
-- **[A world you can drive around](https://sanjaygrr.github.io/perfil-juego-3d/)** (2025). My CV, but you need a car to read it.
-- **[Tic-tac-toe in 3D](https://sanjaygrr.github.io/Gato3D/)** (2025). Up to three players, 27 cubes, and an option to remove the middle one because it was too good.
-- **[The programs I learned with](https://github.com/sanjaygrr/Cosas-python)**. One estimates pi by throwing darts at random. Another makes you guess a number and, when you get it, shouts GANASTE with 31 E's. I'm not fixing that.
+<p>
+  <a href="https://perfil-3d-production-bde6.up.railway.app"><img src="assets/island.jpg" width="32%" alt="A low-poly island seen from the air, with an explorer in a green hat"></a>
+  <a href="https://sanjaygrr.github.io/Gato3D/"><img src="assets/tictactoe.jpg" width="32%" alt="A 3 by 3 by 3 wireframe tic-tac-toe with one X placed"></a>
+  <a href="https://sanjaygrr.github.io/the-cube-tcw/"><img src="assets/cube.jpg" width="32%" alt="A Rubik's cube halfway through a turn"></a>
+</p>
 
-I'm looking for a master's where I can do this during daylight. If you work on spikes, brains or hardware that sleeps when nothing happens, I'm [@sanjaygrr on X](https://x.com/sanjaygrr).
+**[The island](https://perfil-3d-production-bde6.up.railway.app)** &nbsp; My CV as a place. Six stations, day and night, and you can fly.
+
+**[Tic-tac-toe in 3D](https://sanjaygrr.github.io/Gato3D/)** &nbsp; 27 cells, up to three players, and a switch that removes the center.
+
+**[The cube](https://sanjaygrr.github.io/the-cube-tcw/)** &nbsp; Based on [Boris Šehovac's](https://github.com/bsehovac/the-cube) beautiful Rubik's cube. The design is his. The slow times are mine.
+
+---
+
+Looking for a master's in neuromorphic computing or brain-computer interfaces. [@sanjaygrr on X](https://x.com/sanjaygrr)
