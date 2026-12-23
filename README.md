@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Figure 1. Sanjay Ramchandani, one subject on two shifts. Real spikes from a simulated network: by day the neurons fire all at once, after hours each one fires on its own time. Self-report: I'm doing my best xd." width="100%">
+  <img src="assets/night.svg" alt="Night in the mountains: a lit tent, a guitar and an open laptop. Every star is a neuron firing. The mountains are all of them at once." width="100%">
 </p>
 
-I left physics before it could leave me, became a software engineer, and now I'm sneaking back into science through the neuromorphic door. By day I run a boutique hotel and write its software. At night I simulate neurons, which complain less than guests.
+I studied physics, left before finishing and became a software engineer. Programming stuck. I still get a small kick when something I wrote runs on the first try, partly because it's rare.
 
-The figure above is real data: 40 of the 12,500 neurons in [my Brunel (2000) network](https://github.com/sanjaygrr/brunel-2000), with the population rate underneath. Same neurons, different inhibition and input. Left is the hotel at check-in.
+These days I simulate neurons, teach small networks to read brain signals, and fix things in scientific software I like. Away from the keyboard there's a guitar, a piano, and any place dark enough to see the stars.
+
+That sky is real data, by the way: 327 spikes from 40 of the 12,500 neurons in [my Brunel (2000) network](https://github.com/sanjaygrr/brunel-2000). The mountains are the firing rate of the whole network. The tent is artistic license.
 
 ### Neurons
 
@@ -37,10 +39,14 @@ The figure above is real data: 40 of the 12,500 neurons in [my Brunel (2000) net
 | [GSW-Python](https://github.com/TEOS-10/GSW-Python), the seawater equations | Packaging fix ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)) | Merged |
 | | Masked arrays without the warning ([#305](https://github.com/TEOS-10/GSW-Python/pull/305)) | In review |
 | [Norse](https://github.com/norse/norse), spiking networks in PyTorch | Izhikevich neurons and STDP notebook ([#470](https://github.com/norse/norse/pull/470)) | In review |
+| | Neurons that were quietly sharing one reset value ([#482](https://github.com/norse/norse/pull/482)) | In review |
 | [pybioclip](https://github.com/Imageomics/pybioclip), names species from photos | Faster taxonomic aggregation ([#206](https://github.com/Imageomics/pybioclip/pull/206)) | In review |
 
 ### Also in the drawer
 
-A [scorpion that chases your cursor](https://github.com/sanjaygrr/Scorpion_Interactive_Cursor), a [street lamp in 3D](https://github.com/sanjaygrr/street_lamp3d) and a [tic-tac-toe in 3D](https://github.com/sanjaygrr/Gato3D). No scientific value. No regrets.
+- **[A Guitar Hero for a glove](https://github.com/sanjaygrr/Guante)** (2024). Rhythm games to practice hand coordination, made for a special glove. It finds the beat of any song you give it. The menu has one game and eight slots called "Empty". I had plans.
+- **[A world you can drive around](https://sanjaygrr.github.io/perfil-juego-3d/)** (2025). My CV, but you need a car to read it.
+- **[Tic-tac-toe in 3D](https://sanjaygrr.github.io/Gato3D/)** (2025). Up to three players, 27 cubes, and an option to remove the middle one because it was too good.
+- **[The programs I learned with](https://github.com/sanjaygrr/Cosas-python)**. One estimates pi by throwing darts at random. Another makes you guess a number and, when you get it, shouts GANASTE with 31 E's. I'm not fixing that.
 
 I'm looking for a master's where I can do this during daylight. If you work on spikes, brains or hardware that sleeps when nothing happens, I'm [@sanjaygrr on X](https://x.com/sanjaygrr).
