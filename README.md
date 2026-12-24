@@ -34,13 +34,13 @@ I also send small fixes to projects I use, and learn a lot from the people who r
 ### Just for fun
 
 <p>
-  <a href="https://yema.up.railway.app"><img src="assets/yema.jpg" width="49%" alt="A night in the desert made of cubes: four woven lanes of notes and a hand with painted fingertips"></a>
+  <a href="https://guante-production.up.railway.app"><img src="assets/yema.jpg" width="49%" alt="A night in the desert made of cubes: four woven lanes of notes and a hand with painted fingertips"></a>
   <a href="https://perfil-3d-production-bde6.up.railway.app"><img src="assets/island.jpg" width="49%" alt="A low-poly island seen from the air, with an explorer in a green hat"></a>
   <a href="https://sanjaygrr.github.io/Gato3D/"><img src="assets/tictactoe.jpg" width="49%" alt="A 3 by 3 by 3 wireframe tic-tac-toe with one X placed"></a>
   <a href="https://sanjaygrr.github.io/pocket-cube/"><img src="assets/pocket-cube.jpg" width="49%" alt="A scrambled 2 by 2 cube, 10 moves away from solved"></a>
 </p>
 
-**[Yema](https://yema.up.railway.app)** &nbsp; A rhythm game you play with your bare hand. Point a webcam at it, paste a YouTube song, and each finger is a note. Keyboard works too.
+**[Yema](https://guante-production.up.railway.app)** &nbsp; A rhythm game you play with your bare hand. Point a webcam at it, paste a YouTube song, and each finger is a note. Keyboard works too.
 
 **[The island](https://perfil-3d-production-bde6.up.railway.app)** &nbsp; My CV as a place. Six stations, day and night, and you can fly.
 
