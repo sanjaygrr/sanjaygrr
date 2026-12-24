@@ -37,7 +37,7 @@ I also send small fixes to projects I use, and learn a lot from the people who r
   <a href="https://sanjaygrr.github.io/Guante/"><img src="assets/guante.jpg" width="49%" alt="Four lanes of glowing notes running between two ridges drawn from sound"></a>
   <a href="https://perfil-3d-production-bde6.up.railway.app"><img src="assets/island.jpg" width="49%" alt="A low-poly island seen from the air, with an explorer in a green hat"></a>
   <a href="https://sanjaygrr.github.io/Gato3D/"><img src="assets/tictactoe.jpg" width="49%" alt="A 3 by 3 by 3 wireframe tic-tac-toe with one X placed"></a>
-  <a href="https://sanjaygrr.github.io/the-cube-tcw/"><img src="assets/cube.jpg" width="49%" alt="A Rubik's cube halfway through a turn"></a>
+  <a href="https://sanjaygrr.github.io/pocket-cube/"><img src="assets/pocket-cube.jpg" width="49%" alt="A scrambled 2 by 2 cube, 10 moves away from solved"></a>
 </p>
 
 **[Guante](https://sanjaygrr.github.io/Guante/)** &nbsp; A rhythm game you play with your bare hand. Point a webcam at it, paste a YouTube song, and each finger is a note. Keyboard works too.
@@ -46,7 +46,7 @@ I also send small fixes to projects I use, and learn a lot from the people who r
 
 **[Tic-tac-toe in 3D](https://sanjaygrr.github.io/Gato3D/)** &nbsp; 27 cells, up to three players, and a switch that removes the center.
 
-**[The cube](https://sanjaygrr.github.io/the-cube-tcw/)** &nbsp; Based on [Boris Šehovac's](https://github.com/bsehovac/the-cube) beautiful Rubik's cube. The design is his. The slow times are mine.
+**[Pocket cube](https://sanjaygrr.github.io/pocket-cube/)** &nbsp; A 2x2 cube that tells you how many moves you are from solving it. I made it to understand how a program can know that: it visits all 3,674,160 positions. ([code](https://github.com/sanjaygrr/pocket-cube))
 
 ---
 
