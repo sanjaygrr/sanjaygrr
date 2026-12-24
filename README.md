@@ -3,11 +3,11 @@
   <img src="assets/attractor.webp" width="100%" alt="What 12,500 neurons do when they agree. A slowly turning tangle of light: 500 ms of a simulated network drawn from its firing rate, its recent past and its mean voltage.">
 </picture>
 
-I started in physics, became a software engineer, and now spend my free hours on spiking neural networks and brain-computer interfaces. I like questions that end in a number, including when the number says I was wrong.
+Hi, I'm Sanjay. I started in physics, ended up in software, and in my free time I'm learning about spiking neural networks and brain-computer interfaces. I'm an enthusiast, not an expert: most of what's here is me trying to understand something by building it. If you spot a mistake, please tell me.
 
-The figure is data. I simulated the network from [Brunel (2000)](https://github.com/sanjaygrr/brunel-2000), all 12,500 neurons, and drew the path its activity follows. Every loop is one wave of firing through the network, about 180 per second. Orange is where it fires hardest. The code is in [figure](figure).
+The figure comes from my attempt at reproducing the network in [Brunel (2000)](https://github.com/sanjaygrr/brunel-2000), a paper I was studying. It draws the path followed by the activity of its 12,500 simulated neurons. Every loop is one wave of firing through the network, about 180 per second. Orange is where it fires hardest. The code is in [figure](figure).
 
-### Research
+### Things I'm learning
 
 <p>
   <a href="https://github.com/sanjaygrr/spikemoabb"><img src="assets/spikemoabb.png" width="32%" alt="109 brains, two decoders: one line per person, orange for the 42 where the spiking network won"></a>
@@ -15,28 +15,23 @@ The figure is data. I simulated the network from [Brunel (2000)](https://github.
   <a href="https://github.com/sanjaygrr/abejas-spikes"><img src="assets/abejas.png" width="32%" alt="53 hives, one microphone: the microphone lowers the error, counting boxes lowers it more"></a>
 </p>
 
-**[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** &nbsp; Can a spiking network read intentions from EEG as well as the classic method? On 9 people it tied. On 109 it lost, 0.620 to 0.647. The best lead so far: it struggles when each person has few trials.
+**[spikemoabb](https://github.com/sanjaygrr/spikemoabb)** &nbsp; I wanted to see if a spiking network could read intentions from EEG as well as the classic method. On 9 people it tied, on 109 it lost (0.620 to 0.647). I'm still trying to understand why; it may be the few trials per person.
 
-**[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** &nbsp; A classic of theoretical neuroscience, rebuilt in Brian2 and again from scratch in NumPy, to check that the result belongs to the physics and not to the simulator.
+**[brunel-2000](https://github.com/sanjaygrr/brunel-2000)** &nbsp; A classic paper I'm learning from, reproduced in Brian2 and then again in NumPy to make sure I understood what the simulator was doing.
 
-**[abejas-spikes](https://github.com/sanjaygrr/abejas-spikes)** &nbsp; Can a microphone tell how strong a beehive is? Yes. Can it beat counting the boxes? No.
+**[abejas-spikes](https://github.com/sanjaygrr/abejas-spikes)** &nbsp; Can a microphone tell how strong a beehive is? A bit, in the data I tried. Counting the boxes still worked better.
 
-**[flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** &nbsp; A popular mining dataset where models score R² 0.98 by seeing the answers. Without the leak, the same model gets 0.34.
+**[flotation-benchmark](https://github.com/sanjaygrr/flotation-benchmark)** &nbsp; An exercise on data leakage with a public mining dataset: my model went from R² 0.98 to 0.34 once it could no longer see the answers.
 
-**[pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** &nbsp; Chile's power grid from public data, compared with what the grid really did that week.
+**[pypsa-chile](https://github.com/sanjaygrr/pypsa-chile)** &nbsp; A simplified model of Chile's power grid, made with public data to learn how PyPSA works.
 
-**[qe-inspect](https://github.com/sanjaygrr/qe-inspect)** &nbsp; Reads a failed Quantum ESPRESSO run and says what broke.
+**[qe-inspect](https://github.com/sanjaygrr/qe-inspect)** &nbsp; A small tool that reads a failed Quantum ESPRESSO run and tries to point to what went wrong.
 
 ### Open source
 
-| Project | Contribution | |
-| :-- | :-- | :-- |
-| [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth-status) | Chilean reference data, CI fix | merged [#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81) [#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82) |
-| [GSW-Python](https://github.com/TEOS-10/GSW-Python) | Packaging fix, masked arrays | merged [#303](https://github.com/TEOS-10/GSW-Python/pull/303), open [#305](https://github.com/TEOS-10/GSW-Python/pull/305) |
-| [Norse](https://github.com/norse/norse) | Neurons that shared one reset value, STDP notebook | open [#482](https://github.com/norse/norse/pull/482) [#470](https://github.com/norse/norse/pull/470) |
-| [pybioclip](https://github.com/Imageomics/pybioclip) | Faster taxonomic aggregation | open [#206](https://github.com/Imageomics/pybioclip/pull/206) |
+I also send small fixes to projects I use, and learn a lot from the people who review them. So far, a few have been merged in [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth-status) ([#81](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/81), [#82](https://github.com/pypsa-meets-earth/pypsa-earth-status/pull/82)) and [GSW-Python](https://github.com/TEOS-10/GSW-Python) ([#303](https://github.com/TEOS-10/GSW-Python/pull/303)).
 
-### Play
+### Just for fun
 
 <p>
   <a href="https://sanjaygrr.github.io/Guante/"><img src="assets/guante.jpg" width="49%" alt="Four lanes of glowing notes running between two ridges drawn from sound"></a>
@@ -55,4 +50,4 @@ The figure is data. I simulated the network from [Brunel (2000)](https://github.
 
 ---
 
-Looking for a master's in neuromorphic computing or brain-computer interfaces. [@sanjaygrr on X](https://x.com/sanjaygrr)
+I'd love to study this properly, in a master's in neuromorphic computing or brain-computer interfaces. [@sanjaygrr on X](https://x.com/sanjaygrr)
